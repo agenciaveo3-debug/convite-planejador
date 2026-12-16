@@ -1,0 +1,6 @@
+{
+  "name": "WeddingOS AI",
+  "description": "Plataforma completa de gestão e planejamento de casamentos impulsionada por IA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
